@@ -17,5 +17,6 @@
 - Repo: https://github.com/some/repo/
 - Commit: https://github.com/some/repo/commit/sha
 - Command: /knowhows search SomeTerm
+- NL Command: /knowhows on SomeTerms
 
 ...
