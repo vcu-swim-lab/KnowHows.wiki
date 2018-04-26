@@ -14,9 +14,9 @@
 
 
 # Scenarios
-- Repo: https://github.com/some/repo/
-- Commit: https://github.com/some/repo/commit/sha
-- Command: /knowhows search SomeTerm
-- NL Command: /knowhows on SomeTerms
+- Repo: https://github.com/vcu-swim-lab/KnowHows
+- Commit: https://github.com/vcu-swim-lab/KnowHows/commit/31a0d8676e5136c3c3cf993d1f81f1fb2b614e09
+- Command: /knowhows search System.Linq
+- NL Command: /knowhows to write a file
 
 ...
