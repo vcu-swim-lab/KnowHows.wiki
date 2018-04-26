@@ -16,7 +16,5 @@
 # Scenarios
 - Repo: https://github.com/vcu-swim-lab/KnowHows
 - Commit: https://github.com/vcu-swim-lab/KnowHows/commit/31a0d8676e5136c3c3cf993d1f81f1fb2b614e09
-- Command: /knowhows search System.Linq
-- NL Command: /knowhows to write a file
-
-...
+- Basic query: `/knowhows search System.Linq`
+- NLP query: `/knowhows to write a file`
