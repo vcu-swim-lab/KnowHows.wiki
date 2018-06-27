@@ -1,5 +1,5 @@
 - [ ] Verify that the application is being run from `/opt/knowhows`.
 - [ ] **Back up user data.**
 - [ ] Make sure the certificate for the domain does not expire. You can schedule a chron task to do this at least every three months or renew it manually using `certbot-auto renew`.
-- [ ] Production listens on ::5000 and staging listens on ::5050. To listen on :5050 for staging, use `dotnet run --launch-profile Staging`. Follow the instructions in the README for creating a command and tokens.
+- [ ] Production listens on ::5000 and staging listens on ::5050. To listen on ::5050 for staging, use `dotnet run --launch-profile Staging`. Follow the instructions in the README for creating a command and tokens.
 - [ ] If Nuget packages get updated, make sure you have the necessary binary for LibGit2Sharp in the right package directory. Follow the directions [here](https://github.com/vcu-swim-lab/KnowHows/issues/45#issuecomment-393364393). This shouldn't be necessary very soon or if the website is moved off of CentOS.
