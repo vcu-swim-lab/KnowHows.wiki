@@ -1,3 +1,4 @@
+- [ ] Verify that the application is being run from `/opt/knowhows`.
 - [ ] **Back up user data.**
 - [ ] Make sure the certificate for the domain does not expire. You can schedule a chron task to do this at least every three months or renew it manually using `certbot-auto renew`.
 - [ ] Production listens on ::5000 and staging listens on ::5050. To listen on :5050 for staging, use `dotnet run --launch-profile Staging`. Follow the instructions in the README for creating a command and tokens.
